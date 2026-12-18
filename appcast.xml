@@ -3,6 +3,15 @@
   <channel>
     <title>Snapstudio</title>
     <item>
+      <title>Brezza 1.8</title>
+      <pubDate>Fri, 18 Dec 2026 06:02:36 +0000</pubDate>
+      <sparkle:version>168</sparkle:version>
+      <sparkle:shortVersionString>1.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Scrolling capture now finishes long pages, including ones with pinned photos, chat buttons and changing headers, and no longer repeats small pinned icons or the scroll bar down the page. The screenshot editor can zoom in with pinch, the scroll wheel, a slider or shortcuts, with scroll bars and an overview map to move around. Colors are picked in a popover beside the button, the screenshot and video editors share the same background choices, Hide and Spotlight gain shapes and a corner slider, and background sliders respond quickly even on long captures.</p>]]></description>
+      <enclosure url="https://github.com/brilliantworkarounds/snapstudio-releases/releases/download/v1.8/Brezza-1.8.zip" type="application/octet-stream" sparkle:edSignature="Ye3cFG+dQxNmHRY5gZaQp+v/ZKAgiPK+xOzkLE72oZOpcjvsEg54uXsCII5ZhS1ik+dJ8QpT8NUmvvrhIQybBw==" length="7649855" />
+    </item>
+    <item>
       <title>Brezza 1.7</title>
       <pubDate>Fri, 11 Dec 2026 00:26:49 +0000</pubDate>
       <sparkle:version>157</sparkle:version>
