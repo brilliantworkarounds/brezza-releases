@@ -3,6 +3,15 @@
   <channel>
     <title>Brezza</title>
     <item>
+      <title>Brezza 1.9</title>
+      <pubDate>Sat, 19 Dec 2026 20:31:46 +0000</pubDate>
+      <sparkle:version>175</sparkle:version>
+      <sparkle:shortVersionString>1.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>The video&#x27;s aspect ratio has its own button at the top of the editor, with horizontal, vertical, square and classic shapes and where each is used. Zooms follow the cursor when your camera sits beside, above or below the screen, including in vertical videos. The ring around your camera can be any color.</p>]]></description>
+      <enclosure url="https://github.com/brilliantworkarounds/brezza-releases/releases/download/v1.9/Brezza-1.9.zip" type="application/octet-stream" sparkle:edSignature="t5obqgABI558jTI1LTfWtyqiC3ifk74dU+bBl2gnoDvIhdh0MN5+g1ipbQdWD/ivmZfKnSldesAm+EfTII6zDg==" length="8067659" />
+    </item>
+    <item>
       <title>Brezza 1.8.2</title>
       <pubDate>Sat, 19 Dec 2026 19:29:53 +0000</pubDate>
       <sparkle:version>172</sparkle:version>
