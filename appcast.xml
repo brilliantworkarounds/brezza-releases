@@ -3,6 +3,15 @@
   <channel>
     <title>Brezza</title>
     <item>
+      <title>Brezza 1.8.2</title>
+      <pubDate>Sat, 19 Dec 2026 19:29:53 +0000</pubDate>
+      <sparkle:version>172</sparkle:version>
+      <sparkle:shortVersionString>1.8.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Updates now come from Brezza&#x27;s new download address, and the Guide points to brilliantworkarounds.com/brezza for installing on another Mac.</p>]]></description>
+      <enclosure url="https://github.com/brilliantworkarounds/brezza-releases/releases/download/v1.8.2/Brezza-1.8.2.zip" type="application/octet-stream" sparkle:edSignature="80pZxBNO635T/j15Ho2AJWpwJl+57tGlDR2m7/enYNY6RowlmyrY/lMS8HkHgCUAxxVhdPlwLtQ97pNhCJImCA==" length="8043674" />
+    </item>
+    <item>
       <title>Brezza 1.8.1</title>
       <pubDate>Sat, 19 Dec 2026 19:16:32 +0000</pubDate>
       <sparkle:version>170</sparkle:version>
