@@ -3,6 +3,15 @@
   <channel>
     <title>Snapstudio</title>
     <item>
+      <title>Brezza 1.8.1</title>
+      <pubDate>Sat, 19 Dec 2026 19:16:32 +0000</pubDate>
+      <sparkle:version>170</sparkle:version>
+      <sparkle:shortVersionString>1.8.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Brings the Brezza Guide up to date with 1.8: zooming in on screenshots, shapes for Hide and Spotlight, backgrounds and the color picker, and how scrolling capture finishes a long page. The zoom shortcuts are on the Keyboard Shortcuts page.</p>]]></description>
+      <enclosure url="https://github.com/brilliantworkarounds/snapstudio-releases/releases/download/v1.8.1/Brezza-1.8.1.zip" type="application/octet-stream" sparkle:edSignature="B0BzrYLD4QgY8R8BaGhwakxYzJPHmr3kSxo3Y+BNA7uve26saHUDnKRTkpxmrCN3wN4Bl/vhuMNePX2qwVFRDw==" length="8048345" />
+    </item>
+    <item>
       <title>Brezza 1.8</title>
       <pubDate>Fri, 18 Dec 2026 06:02:36 +0000</pubDate>
       <sparkle:version>168</sparkle:version>
