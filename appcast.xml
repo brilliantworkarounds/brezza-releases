@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
-    <title>Snapstudio</title>
+    <title>Brezza</title>
     <item>
       <title>Brezza 1.8.1</title>
       <pubDate>Sat, 19 Dec 2026 19:16:32 +0000</pubDate>
@@ -9,7 +9,7 @@
       <sparkle:shortVersionString>1.8.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>Brings the Brezza Guide up to date with 1.8: zooming in on screenshots, shapes for Hide and Spotlight, backgrounds and the color picker, and how scrolling capture finishes a long page. The zoom shortcuts are on the Keyboard Shortcuts page.</p>]]></description>
-      <enclosure url="https://github.com/brilliantworkarounds/snapstudio-releases/releases/download/v1.8.1/Brezza-1.8.1.zip" type="application/octet-stream" sparkle:edSignature="B0BzrYLD4QgY8R8BaGhwakxYzJPHmr3kSxo3Y+BNA7uve26saHUDnKRTkpxmrCN3wN4Bl/vhuMNePX2qwVFRDw==" length="8048345" />
+      <enclosure url="https://github.com/brilliantworkarounds/brezza-releases/releases/download/v1.8.1/Brezza-1.8.1.zip" type="application/octet-stream" sparkle:edSignature="B0BzrYLD4QgY8R8BaGhwakxYzJPHmr3kSxo3Y+BNA7uve26saHUDnKRTkpxmrCN3wN4Bl/vhuMNePX2qwVFRDw==" length="8048345" />
     </item>
     <item>
       <title>Brezza 1.8</title>
@@ -18,7 +18,7 @@
       <sparkle:shortVersionString>1.8</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>Scrolling capture now finishes long pages, including ones with pinned photos, chat buttons and changing headers, and no longer repeats small pinned icons or the scroll bar down the page. The screenshot editor can zoom in with pinch, the scroll wheel, a slider or shortcuts, with scroll bars and an overview map to move around. Colors are picked in a popover beside the button, the screenshot and video editors share the same background choices, Hide and Spotlight gain shapes and a corner slider, and background sliders respond quickly even on long captures.</p>]]></description>
-      <enclosure url="https://github.com/brilliantworkarounds/snapstudio-releases/releases/download/v1.8/Brezza-1.8.zip" type="application/octet-stream" sparkle:edSignature="Ye3cFG+dQxNmHRY5gZaQp+v/ZKAgiPK+xOzkLE72oZOpcjvsEg54uXsCII5ZhS1ik+dJ8QpT8NUmvvrhIQybBw==" length="7649855" />
+      <enclosure url="https://github.com/brilliantworkarounds/brezza-releases/releases/download/v1.8/Brezza-1.8.zip" type="application/octet-stream" sparkle:edSignature="Ye3cFG+dQxNmHRY5gZaQp+v/ZKAgiPK+xOzkLE72oZOpcjvsEg54uXsCII5ZhS1ik+dJ8QpT8NUmvvrhIQybBw==" length="7649855" />
     </item>
     <item>
       <title>Brezza 1.7</title>
@@ -27,7 +27,7 @@
       <sparkle:shortVersionString>1.7</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>A new Guide for beginners. It starts with the Brezza menu in the menu bar, shows real pictures of every tool and settings panel, and opens any picture bigger when you click it.</p>]]></description>
-      <enclosure url="https://github.com/brilliantworkarounds/snapstudio-releases/releases/download/v1.7/Brezza-1.7.zip" type="application/octet-stream" sparkle:edSignature="mS0Rw2OrO493GEDvJlY00v24v5Y/taVdDEuix2VmGutbQHYfpvzmQNWj7Me+UADzK4xmFAaS19hcK4rdyAQcDw==" length="7571724" />
+      <enclosure url="https://github.com/brilliantworkarounds/brezza-releases/releases/download/v1.7/Brezza-1.7.zip" type="application/octet-stream" sparkle:edSignature="mS0Rw2OrO493GEDvJlY00v24v5Y/taVdDEuix2VmGutbQHYfpvzmQNWj7Me+UADzK4xmFAaS19hcK4rdyAQcDw==" length="7571724" />
     </item>
     <item>
       <title>Brezza 1.6</title>
@@ -35,62 +35,62 @@
       <sparkle:version>152</sparkle:version>
       <sparkle:shortVersionString>1.6</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Snapstudio is now Brezza, with a new name, icon and colors. New: trim GIF recordings and reopen them from the Library, a Spotlight tool with its own timeline lane, per-tool annotation styles, a Hide desktop icons switch, steadier computer audio, audio interfaces with more than two inputs, more camera layouts, and V to turn timeline effects off. Capture Text now takes a single line. The capture overlay appears much faster on large displays. New projects end in .brezza and save to Movies/Brezza; older projects still open.</p>]]></description>
-      <enclosure url="https://github.com/brilliantworkarounds/snapstudio-releases/releases/download/v1.6/Brezza-1.6.zip" type="application/octet-stream" sparkle:edSignature="VlJp4UpfGNwA+2LNCd9JXqGLWPCXSOO1uS2xgcJ7LCiF9+xIwfo723OaeWQuKw6yx6l5tnNwOO6/NP/4nSjWDw==" length="5227808" />
+      <description><![CDATA[<p>A new name, Brezza, with a new icon and colors. New: trim GIF recordings and reopen them from the Library, a Spotlight tool with its own timeline lane, per-tool annotation styles, a Hide desktop icons switch, steadier computer audio, audio interfaces with more than two inputs, more camera layouts, and V to turn timeline effects off. Capture Text now takes a single line. The capture overlay appears much faster on large displays. New projects end in .brezza and save to Movies/Brezza; older projects still open.</p>]]></description>
+      <enclosure url="https://github.com/brilliantworkarounds/brezza-releases/releases/download/v1.6/Brezza-1.6.zip" type="application/octet-stream" sparkle:edSignature="VlJp4UpfGNwA+2LNCd9JXqGLWPCXSOO1uS2xgcJ7LCiF9+xIwfo723OaeWQuKw6yx6l5tnNwOO6/NP/4nSjWDw==" length="5227808" />
     </item>
     <item>
-      <title>Snapstudio 1.5</title>
+      <title>Brezza 1.5</title>
       <pubDate>Tue, 10 Nov 2026 19:34:55 +0000</pubDate>
       <sparkle:version>84</sparkle:version>
       <sparkle:shortVersionString>1.5</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>Fixes the guide&#x27;s left-hand menu, which kept highlighting the first topic you clicked instead of the one you&#x27;re reading.</p>]]></description>
-      <enclosure url="https://github.com/brilliantworkarounds/snapstudio-releases/releases/download/v1.5/Snapstudio-1.5.zip" type="application/octet-stream" sparkle:edSignature="JY4PYt4rBMpkB4YeMSVs8At42aEZbs40f+bv88XaQaQ19s1NOGq60TTl07b5JnRpTkftaT3Pmqf5WS+TNawiDA==" length="6800285" />
+      <enclosure url="https://github.com/brilliantworkarounds/brezza-releases/releases/download/v1.5/Snapstudio-1.5.zip" type="application/octet-stream" sparkle:edSignature="JY4PYt4rBMpkB4YeMSVs8At42aEZbs40f+bv88XaQaQ19s1NOGq60TTl07b5JnRpTkftaT3Pmqf5WS+TNawiDA==" length="6800285" />
     </item>
     <item>
-      <title>Snapstudio 1.4</title>
+      <title>Brezza 1.4</title>
       <pubDate>Tue, 10 Nov 2026 19:27:33 +0000</pubDate>
       <sparkle:version>83</sparkle:version>
       <sparkle:shortVersionString>1.4</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Adds a Snapstudio Guide. Open it from Help &gt; Snapstudio Guide (⌘?) or Guide… in the menu bar menu. It covers recording, editing, zooms, sound, captions, exporting, screenshots, annotating, GIFs and keyboard shortcuts, with labeled pictures of the recording bar and the editor.</p>]]></description>
-      <enclosure url="https://github.com/brilliantworkarounds/snapstudio-releases/releases/download/v1.4/Snapstudio-1.4.zip" type="application/octet-stream" sparkle:edSignature="IIaA0dxAPcO8oCjSjIEe7levJIHBacSk6amxVkvMiWNpyQX7SV+Zig4vuosebudi6jQioXpXXsTbkGqeKijSAQ==" length="6799478" />
+      <description><![CDATA[<p>Adds a Brezza Guide. Open it from Help &gt; Brezza Guide (⌘?) or Guide… in the menu bar menu. It covers recording, editing, zooms, sound, captions, exporting, screenshots, annotating, GIFs and keyboard shortcuts, with labeled pictures of the recording bar and the editor.</p>]]></description>
+      <enclosure url="https://github.com/brilliantworkarounds/brezza-releases/releases/download/v1.4/Snapstudio-1.4.zip" type="application/octet-stream" sparkle:edSignature="IIaA0dxAPcO8oCjSjIEe7levJIHBacSk6amxVkvMiWNpyQX7SV+Zig4vuosebudi6jQioXpXXsTbkGqeKijSAQ==" length="6799478" />
     </item>
     <item>
-      <title>Snapstudio 1.3</title>
+      <title>Brezza 1.3</title>
       <pubDate>Tue, 10 Nov 2026 19:08:57 +0000</pubDate>
       <sparkle:version>81</sparkle:version>
       <sparkle:shortVersionString>1.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>A redesigned editor with a tool rail, named lanes, and light and dark colors that follow macOS. Recording: pause and resume, recordings that survive a crash, a face camera with layouts that change during the video, 24-bit lossless audio, background noise removal, a live microphone meter, and areas locked to a shape. Editing: captions and transcript editing, on-screen key presses, blur and image overlays, motion blur on zooms, sharper zoomed-in text with on-device AI sharpening, and sound polish with a voice compressor, limiter, noise gate, loudness matching and gain up to +40 dB. Exporting: runs in the background with presets and a file size limit, HEVC exports 1.5x faster, and colors are truer with less banding. Also a project library, screenshot extras and many fixes.</p>]]></description>
-      <enclosure url="https://github.com/brilliantworkarounds/snapstudio-releases/releases/download/v1.3/Snapstudio-1.3.zip" type="application/octet-stream" sparkle:edSignature="ZJ0SS8V7D5Dz7Dh+woacO6zdKC3SSUJQ7Ac8NIvwaTGKGh0+VAMGX9Oa9eyPQUoxsonJWHDg8Ls/xkyvWTUGBg==" length="6461802" />
+      <enclosure url="https://github.com/brilliantworkarounds/brezza-releases/releases/download/v1.3/Snapstudio-1.3.zip" type="application/octet-stream" sparkle:edSignature="ZJ0SS8V7D5Dz7Dh+woacO6zdKC3SSUJQ7Ac8NIvwaTGKGh0+VAMGX9Oa9eyPQUoxsonJWHDg8Ls/xkyvWTUGBg==" length="6461802" />
     </item>
     <item>
-      <title>Snapstudio 1.2</title>
+      <title>Brezza 1.2</title>
       <pubDate>Sat, 31 Oct 2026 20:50:00 +0000</pubDate>
       <sparkle:version>18</sparkle:version>
       <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>A resizable timeline, text and callouts you can move and resize right on the preview, corner roundness for boxes, each callout kind remembering its last look, and a folder chooser in the export window.</p>]]></description>
-      <enclosure url="https://github.com/brilliantworkarounds/snapstudio-releases/releases/download/v1.2/Snapstudio-1.2.zip" type="application/octet-stream" sparkle:edSignature="Ch3n6yHMyLxskQ9KySl/1veYzXp2gM2hQI0S9vyJx6v9VTwsNQgOOXOvuDT2NR4DnawgXlfPxfuCzr1jCaKtCQ==" length="4080864" />
+      <enclosure url="https://github.com/brilliantworkarounds/brezza-releases/releases/download/v1.2/Snapstudio-1.2.zip" type="application/octet-stream" sparkle:edSignature="Ch3n6yHMyLxskQ9KySl/1veYzXp2gM2hQI0S9vyJx6v9VTwsNQgOOXOvuDT2NR4DnawgXlfPxfuCzr1jCaKtCQ==" length="4080864" />
     </item>
     <item>
-      <title>Snapstudio 1.1</title>
+      <title>Brezza 1.1</title>
       <pubDate>Sat, 31 Oct 2026 20:23:39 +0000</pubDate>
       <sparkle:version>15</sparkle:version>
       <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>New editing tools: a waveform on the timeline, clip speed, freeze frames, text and callouts, fades, chapters, click sounds, silence cutting, Zoom on Speech, snapping and reordering, and per-zoom zoom in and out. GIF export can play forward then backward.</p>]]></description>
-      <enclosure url="https://github.com/brilliantworkarounds/snapstudio-releases/releases/download/v1.1/Snapstudio-1.1.zip" type="application/octet-stream" sparkle:edSignature="K5MPyDEwA98cdQzL6hQFk6OISynIwFr3rASNNljsvHO+agizk3cF0fei/CW8TF63Wiwm/OPlBMD1cVvdo9/pDA==" length="4025201" />
+      <enclosure url="https://github.com/brilliantworkarounds/brezza-releases/releases/download/v1.1/Snapstudio-1.1.zip" type="application/octet-stream" sparkle:edSignature="K5MPyDEwA98cdQzL6hQFk6OISynIwFr3rASNNljsvHO+agizk3cF0fei/CW8TF63Wiwm/OPlBMD1cVvdo9/pDA==" length="4025201" />
     </item>
     <item>
-      <title>Snapstudio 1.0</title>
+      <title>Brezza 1.0</title>
       <pubDate>Fri, 30 Oct 2026 17:49:25 +0000</pubDate>
       <sparkle:version>7</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>First release: screenshots with annotation, scrolling capture, GIF recording with smooth cursor, and screen recording with an editor for zooms, cursor and backgrounds.</p>]]></description>
-      <enclosure url="https://github.com/brilliantworkarounds/snapstudio-releases/releases/download/v1.0/Snapstudio-1.0.zip" type="application/octet-stream" sparkle:edSignature="AL/Sw3VEQATtWO0mgOPQpRssM9qBfkgsVtNmEBWmHsnqBGHK+M00bcB1jOpMzh90SmDGyeBRKcTDwIKKqlSXBA==" length="3712998" />
+      <enclosure url="https://github.com/brilliantworkarounds/brezza-releases/releases/download/v1.0/Snapstudio-1.0.zip" type="application/octet-stream" sparkle:edSignature="AL/Sw3VEQATtWO0mgOPQpRssM9qBfkgsVtNmEBWmHsnqBGHK+M00bcB1jOpMzh90SmDGyeBRKcTDwIKKqlSXBA==" length="3712998" />
     </item>
   </channel>
 </rss>
