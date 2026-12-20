@@ -3,6 +3,15 @@
   <channel>
     <title>Brezza</title>
     <item>
+      <title>Brezza 1.9.1</title>
+      <pubDate>Sun, 20 Dec 2026 06:12:07 +0000</pubDate>
+      <sparkle:version>180</sparkle:version>
+      <sparkle:shortVersionString>1.9.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Changes on the Camera lane can now be instant: turn off Animate in or Animate out for any block. The timeline stays steady while you drag its zoom slider, instead of jumping sideways. AI sharpening for zooms is gone, so zoomed 4K exports that used it finish sooner, with the regular sharpening that looked as good or better in our tests.</p>]]></description>
+      <enclosure url="https://github.com/brilliantworkarounds/brezza-releases/releases/download/v1.9.1/Brezza-1.9.1.zip" type="application/octet-stream" sparkle:edSignature="SS9nQcf9XbOy9UnEpEYBu6AXkNQSsc/70uY0Sy+Cka8OLjviFEpf49PB3L6jqy/w65iQFHpvAHUti9l8DTbqAQ==" length="6865939" />
+    </item>
+    <item>
       <title>Brezza 1.9</title>
       <pubDate>Sat, 19 Dec 2026 20:31:46 +0000</pubDate>
       <sparkle:version>175</sparkle:version>
